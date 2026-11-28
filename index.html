@@ -1,0 +1,133 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Cuidado domiciliar humanizado para idosos. Experiência, responsabilidade, companhia e respeito."><title>Cuidado Além do Tempo — Cuidadora de Idosos</title><style>
+:root{--verde:#243B37;--verde2:#57736B;--ouro:#B69A65;--ouro-escuro:#725A2C;--creme:#FAF7F0;--areia:#EADFC8;--texto:#2C403C}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:18px/1.7 "Segoe UI",system-ui,Arial,sans-serif;color:var(--texto);background:var(--creme)}
+section{padding:88px max(24px,calc((100% - 1120px)/2));scroll-margin-top:80px}
+h1,h2,h3,.brand{font-family:Georgia,serif;font-weight:normal;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(38px,5.2vw,64px);margin:12px 0 20px}h2{font-size:clamp(30px,4vw,44px);margin:8px 0 22px}h3{font-size:22px;margin:0 0 8px}
+header{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px 24px;padding:14px max(24px,calc((100% - 1120px)/2));background:rgba(36,59,55,.97);color:var(--creme);box-shadow:0 2px 18px #0003}
+header .brand{font-size:23px}header small{display:block;font:11px Arial;letter-spacing:2.5px;color:var(--areia)}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center}
+nav a{color:var(--creme);text-decoration:none;font-size:16px;padding:6px 0;border-bottom:2px solid transparent}nav a:hover{border-color:var(--ouro)}
+.dark{background:var(--verde);color:var(--creme)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;background:radial-gradient(circle at 80% 30%,#fffdf7,var(--areia))}
+.hero p{margin:0 0 28px;font-size:20px;max-width:560px}
+.hero .lema{font:italic 19px Georgia,serif;color:var(--ouro-escuro);margin:26px 0 0}
+.acoes{display:flex;gap:14px;flex-wrap:wrap}
+.arte{aspect-ratio:1;max-width:400px;width:100%;justify-self:center;border-radius:50% 50% 24px 24px;background:linear-gradient(160deg,#fffdf8,#d9ccb0);display:grid;place-items:center;box-shadow:0 24px 60px #243b3726;border:10px solid #fffdf8}
+.arte svg{width:78%;height:auto}
+.eyebrow{font-size:13px;letter-spacing:2.5px;font-weight:bold;color:var(--ouro-escuro)}.dark .eyebrow{color:var(--areia)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
+.tile{background:#fffdf9;border:1px solid #e4dccb;border-top:4px solid var(--ouro);padding:28px 24px;border-radius:14px;box-shadow:0 8px 28px #243b3710}
+.tile p{margin:0}
+.center{text-align:center}.center>p{max-width:700px;margin-inline:auto;margin-bottom:34px}
+.faixa{background:var(--verde2);color:#fff;padding-block:26px}
+.beige{background:var(--areia)}.soft{background:#F1EBDD}
+.sobre{display:grid;grid-template-columns:.75fr 1.25fr;gap:56px;align-items:start}
+.retrato{aspect-ratio:4/5;border-radius:200px 200px 18px 18px;background:linear-gradient(170deg,var(--verde2),var(--verde));display:grid;place-content:center;text-align:center;color:var(--areia);box-shadow:16px 16px 0 var(--areia)}
+.retrato span{font:96px/1 Georgia,serif}.retrato small{letter-spacing:3px;font-size:13px}
+blockquote{border-left:4px solid var(--ouro);padding-left:22px;font:italic 25px/1.5 Georgia,serif;margin:30px 0}
+.publico{list-style:none;padding:0;margin:0}
+.publico li{background:#fffdf9;padding:16px 20px;border-radius:12px}.publico li::before{content:"\2713";color:var(--ouro-escuro);font-weight:bold;margin-right:12px}
+.estreito{padding-inline:max(24px,calc((100% - 780px)/2))}
+details{background:#fffdf9;border:1px solid #e4dccb;border-radius:12px;padding:18px 22px;margin-bottom:12px}summary{cursor:pointer;font-weight:bold}
+.contato{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.cartao{background:#fffdf9;padding:32px;border-radius:18px;box-shadow:0 16px 50px #243b371a}
+label{display:block;font-weight:bold}
+input,select{width:100%;padding:14px;margin:6px 0 18px;border:1px solid #8d968f;border-radius:8px;font:inherit;background:#fff;color:inherit}
+.btn,button{display:inline-block;background:var(--verde);color:#fff;border:2px solid var(--verde);border-radius:40px;padding:14px 28px;font:bold 17px "Segoe UI",Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover,button:hover{filter:brightness(1.2)}
+.btn.linha{background:transparent;color:var(--verde)}
+.dark .btn{background:var(--areia);border-color:var(--areia);color:var(--verde);margin-top:14px}
+footer{background:#1B2E2A;color:var(--creme);text-align:center;padding:48px 24px 96px}footer .brand{font-size:26px}
+#resultado{white-space:pre-wrap;padding:18px;background:var(--areia);border-radius:10px}
+.flutuante{position:fixed;right:18px;bottom:18px;z-index:20;background:#17613F;border-color:#fff;box-shadow:0 8px 24px #0005;padding:12px 22px}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+@media(max-width:800px){.hero,.sobre,.contato{grid-template-columns:1fr;gap:36px}section{padding-block:60px}header{justify-content:center;text-align:center;padding-block:10px}header small{display:none}header .brand{font-size:20px}nav{gap:20px}.hero{text-align:center}.hero p{margin-inline:auto}.acoes{justify-content:center}.arte{max-width:260px}.retrato{width:100%;max-width:300px;justify-self:center}.cartao{padding:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.redes{display:flex;flex-wrap:wrap;gap:12px}.redes a{color:inherit;border:1px solid currentColor;border-radius:30px;padding:8px 18px;text-decoration:none;font-size:16px}.redes:empty{display:none}footer .redes{justify-content:center;margin-bottom:20px}
+.hero{grid-template-columns:1fr;text-align:center}.hero p{margin-inline:auto}.hero .acoes{justify-content:center}
+
+section{padding-block:clamp(56px,8vw,96px)}
+header{background:rgba(250,247,240,.92);backdrop-filter:blur(10px);color:var(--verde);box-shadow:0 1px 0 #243b3718}
+header small{color:var(--ouro-escuro)}nav a{color:var(--verde)}
+.tile{border:0;box-shadow:none;background:#fffdf9;border-radius:18px}
+.soft .tile{padding:24px}
+.beige{background:#F1EBDD}.soft.estreito,#etapas{background:transparent}
+.retrato{box-shadow:none}
+.cartao{box-shadow:none}
+details{border:0}
+.btn,button,nav a,.redes a{transition:filter .25s,border-color .25s,transform .25s}
+.btn:hover,button:hover{transform:translateY(-2px)}
+.surgir{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.surgir.visivel{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+dialog{width:min(560px,calc(100% - 24px));max-height:90vh;overflow:auto;border:0;border-radius:20px;padding:28px;background:#fffdf9;color:var(--texto);box-shadow:0 24px 80px #0006}
+dialog::backdrop{background:#14241fb3}
+dialog[open]{animation:abrir .3s ease}@keyframes abrir{from{opacity:0;transform:translateY(16px)}}
+dialog h2{font-size:30px;margin-right:48px}
+.fechar{position:absolute;top:16px;right:16px;width:44px;height:44px;padding:0;font-size:26px;line-height:1}
+textarea{width:100%;padding:14px;margin:6px 0 10px;border:1px solid #8d968f;border-radius:8px;font:inherit;color:inherit;resize:vertical}
+fieldset{border:0;padding:0;margin:0 0 18px;display:flex;flex-wrap:wrap;gap:8px}legend{font-weight:bold;padding:0;margin-bottom:6px}
+.dia{display:flex;align-items:center;gap:6px;font-weight:normal;border:1px solid #8d968f;border-radius:30px;padding:6px 14px;cursor:pointer}.dia input{width:auto;margin:0}
+.aviso{font-size:15px}body:has(dialog[open]){overflow:hidden}
+@media(prefers-reduced-motion:reduce){dialog[open]{animation:none}}
+#detalhes details{border:1px solid #e4dccb;padding:14px 18px}#detalhes ul{padding-left:20px;margin:10px 0 0}
+</style></head><body>
+<header><div class="brand">∞ Cuidado Além do Tempo<br><small style="font:11px Arial;letter-spacing:2px">CUIDADO DOMICILIAR AO IDOSO</small></div><nav><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav></header>
+<section class="hero"><div><svg width="135" height="85" viewBox="0 0 130 85" aria-hidden="true"><path d="M65 42C38 5 10 13 10 42S38 79 65 42 120 5 120 42 92 79 65 42" fill="none" stroke="#57736B" stroke-width="3.5"/><path d="M65 28C50 9 37 30 65 51 93 30 80 9 65 28" fill="#B69A65"/></svg><div class="eyebrow">EXPERIÊNCIA · RESPEITO · HUMANIDADE</div><h1>O tempo passa.<br>O cuidado permanece.</h1><p>Assistência domiciliar humanizada para idosos, proporcionando conforto, companhia e atenção especial a quem você mais ama.</p><div class="acoes"><a class="btn" href="#atendimento">Solicitar atendimento →</a><a class="btn linha" href="#detalhes">Ver serviços</a></div><div class="lema">Porque o afeto não envelhece.</div></div></section>
+<section id="sobre" class="sobre"><!-- Quando houver foto autorizada, troque o bloco "retrato" por uma tag img --><div class="retrato" aria-hidden="true"><svg width="150" height="98" viewBox="0 0 130 85"><path d="M65 42C38 5 10 13 10 42S38 79 65 42 120 5 120 42 92 79 65 42" fill="none" stroke="#EADFC8" stroke-width="3.5"/><path d="M65 28C50 9 37 30 65 51 93 30 80 9 65 28" fill="#B69A65"/></svg></div><div><div class="eyebrow">QUEM ESTÁ POR TRÁS DO CUIDADO</div><h2>Uma história de dedicação à vida.</h2><p>Tenho experiência anterior em enfermagem e no cuidado de idosos, incluindo pessoas acamadas que necessitam de atenção especial em sua rotina.</p><p>Minha trajetória me ensinou que cuidar vai muito além das necessidades físicas. É oferecer segurança, companhia, conforto e respeito à individualidade de cada pessoa.</p><p>Dessa dedicação nasceu o Cuidado Além do Tempo, com o propósito de oferecer um atendimento humanizado, responsável e acolhedor.</p><blockquote>Cuidar é valorizar a vida em todas as suas fases.</blockquote><div class="eyebrow">FUNDADORA E CUIDADORA</div></div></section>
+<section id="servicos" class="soft"><div class="eyebrow center">NOSSOS SERVIÇOS</div><h2 class="center">Cuidado em cada detalhe.</h2><p class="center">Acompanhamento individualizado, respeitando as necessidades e a rotina de cada idoso.</p><div class="grid" id="servicos-grid"></div></section>
+<section class="dark center"><div class="eyebrow">NOSSO PROPÓSITO</div><h2>Quem cuidou de nós também merece ser cuidado.</h2><p>Acreditamos que envelhecer com dignidade é um direito. Cada pessoa carrega uma história única, que merece ser acolhida com respeito, paciência e carinho.</p><a class="btn" href="#atendimento">Converse conosco</a></section>
+<section class="beige"><div class="eyebrow center">PARA QUEM É NOSSO ATENDIMENTO</div><h2 class="center">Cada pessoa merece um cuidado especial.</h2><ul class="publico grid"><li>Idosos que necessitam de companhia.</li><li>Idosos com mobilidade reduzida.</li><li>Pessoas idosas acamadas.</li><li>Idosos que precisam de auxílio nas atividades diárias.</li><li>Famílias que necessitam de apoio na rotina de cuidados.</li></ul></section>
+<section><div class="eyebrow center">COMO FUNCIONA</div><h2 class="center">Simples desde o primeiro contato.</h2><div class="grid" id="etapas"></div></section>
+<section id="duvidas" class="soft estreito"><div class="eyebrow">TIRE SUAS DÚVIDAS</div><h2>Perguntas frequentes</h2><div id="faq"></div></section>
+<section id="contato" class="contato"><div><div class="eyebrow">FALE CONOSCO</div><h2>O primeiro passo para um cuidado especial.</h2><p>Estamos aqui para ouvir e compreender sua família.</p><div class="redes"></div></div><div class="cartao"><p>Conte um pouco sobre a rotina e o apoio que sua família procura.</p><a class="btn" href="#atendimento">Solicitar atendimento →</a></div></section>
+<footer><div class="brand">∞ Cuidado Além do Tempo</div><p>Porque o afeto não envelhece.</p><div class="redes"></div>Assistência domiciliar ao idoso<br>© 2026 Cuidado Além do Tempo.</footer>
+<a class="btn flutuante" id="flutuante" href="#atendimento">Fale conosco</a>
+<dialog id="atendimento" aria-labelledby="atendimento-titulo"><button type="button" class="fechar" aria-label="Fechar">×</button><h2 id="atendimento-titulo">Solicitar atendimento</h2><form id="form"><label for="nome">Seu nome</label><input id="nome" name="nome" required><label for="tipo">Tipo de atendimento</label><select id="tipo" name="tipo"><option>Cuidados com idoso acamado</option><option>Acompanhamento diário</option><option>Companhia e auxílio na rotina</option><option>Acompanhamento externo</option><option>Outros cuidados</option></select><label for="periodo">Período desejado</label><select id="periodo" name="periodo"><option>A combinar</option><option>Manhã</option><option>Tarde</option><option>Noite</option><option>Período integral</option></select><label for="local">Cidade e bairro</label><input id="local" name="local"><label for="idade">Idade do idoso</label><input id="idade" name="idade" type="number" min="1" max="130" inputmode="numeric">
+<label for="mobilidade">Mobilidade</label><select id="mobilidade" name="mobilidade"><option>Prefiro conversar depois</option><option>Anda sem ajuda</option><option>Precisa de apoio para andar</option><option>Usa cadeira de rodas</option><option>Acamado</option></select>
+<fieldset><legend>Dias desejados</legend><label class="dia"><input type="checkbox" name="dias" value="Seg">Seg</label><label class="dia"><input type="checkbox" name="dias" value="Ter">Ter</label><label class="dia"><input type="checkbox" name="dias" value="Qua">Qua</label><label class="dia"><input type="checkbox" name="dias" value="Qui">Qui</label><label class="dia"><input type="checkbox" name="dias" value="Sex">Sex</label><label class="dia"><input type="checkbox" name="dias" value="Sáb">Sáb</label><label class="dia"><input type="checkbox" name="dias" value="Dom">Dom</label></fieldset>
+<label for="horario">Horário aproximado</label><input id="horario" name="horario" placeholder="Ex.: das 8h às 17h">
+<label for="obs">Observações</label><textarea id="obs" name="obs" rows="3" maxlength="500"></textarea>
+<p class="aviso">Só o nome é obrigatório. Não inclua documentos nem detalhes médicos.</p><button>Preparar mensagem de atendimento →</button></form><p id="resultado" hidden aria-live="polite"></p></dialog>
+<dialog id="detalhes" aria-labelledby="detalhes-titulo"><button type="button" class="fechar" aria-label="Fechar">×</button><h2 id="detalhes-titulo">Nossos serviços</h2><p>Toque em um serviço para ver os detalhes.</p><details name="servico"><summary>Cuidados com acamados</summary><ul><li>Conforto no leito e organização do ambiente</li><li>Auxílio nas mudanças de posição, conforme orientação da equipe de saúde</li><li>Atenção às necessidades ao longo do período combinado</li></ul></details><details name="servico"><summary>Higiene pessoal</summary><ul><li>Auxílio no banho e na higiene diária</li><li>Apoio para vestir-se e arrumar-se</li><li>Respeito à privacidade e às preferências</li></ul></details><details name="servico"><summary>Alimentação</summary><ul><li>Auxílio durante as refeições</li><li>Incentivo à hidratação</li><li>Respeito às orientações da família e da equipe de saúde</li></ul></details><details name="servico"><summary>Mobilidade</summary><ul><li>Apoio para caminhar pela casa</li><li>Auxílio para sentar e levantar</li><li>Respeito aos limites de cada pessoa</li></ul></details><details name="servico"><summary>Companhia e bem-estar</summary><ul><li>Conversa e presença acolhedora</li><li>Atividades recreativas, como leitura e jogos</li><li>Respeito aos gostos e ao ritmo do idoso</li></ul></details><details name="servico"><summary>Rotina domiciliar</summary><ul><li>Acompanhamento dos horários e hábitos</li><li>Apoio nas atividades do dia a dia do idoso</li><li>Rotina alinhada previamente com a família</li></ul></details><details name="servico"><summary>Acompanhamento externo</summary><ul><li>Passeios</li><li>Consultas e compromissos</li><li>Dias, horários e deslocamento combinados com antecedência</li></ul></details><details name="servico"><summary>Apoio à família</summary><ul><li>Informações sobre como foi o período</li><li>Alinhamento de mudanças na rotina</li><li>Comunicação clara durante o atendimento</li></ul></details><p class="aviso">As atividades são combinadas conforme a necessidade, a disponibilidade e os limites da atuação profissional. O serviço de cuidadora não substitui médicos ou serviços de enfermagem.</p><button type="button" class="pedir">Solicitar atendimento →</button></dialog>
+<script>
+// ===== DADOS DE CONTATO: preencha entre as aspas. O que ficar vazio não aparece no site. =====
+const CONTATOS={
+  whatsapp:'',   // somente números: 55 + DDD + número
+  instagram:'',  // somente o nome do perfil, sem @
+  facebook:'',   // endereço completo da página (https://...)
+  email:''
+};
+// ============================================================================================
+const WHATSAPP=CONTATOS.whatsapp;
+const links=[
+  ['WhatsApp',CONTATOS.whatsapp,v=>'https://wa.me/'+v],
+  ['Instagram',CONTATOS.instagram,v=>'https://www.instagram.com/'+v],
+  ['Facebook',CONTATOS.facebook,v=>v],
+  ['E-mail',CONTATOS.email,v=>'mailto:'+v]
+].filter(([,v])=>v);
+document.querySelectorAll('.redes').forEach(el=>links.forEach(([nome,v,url])=>{const a=document.createElement('a');a.textContent=nome;a.href=url(v);if(nome!=='E-mail'){a.target='_blank';a.rel='noopener'}el.append(a)}));
+if(WHATSAPP){const w=document.getElementById('flutuante');w.href='https://wa.me/'+WHATSAPP;w.textContent='WhatsApp';}
+const cards=(id,items)=>{const el=document.getElementById(id);items.forEach(([t,d])=>{const a=document.createElement('article');a.className='tile';const h=document.createElement('h3');h.textContent=t;const p=document.createElement('p');p.textContent=d;a.append(h,p);el.append(a)})};
+cards('servicos-grid',[['Cuidados com acamados','Apoio nas atividades diárias, conforto e atenção às necessidades individuais.'],['Higiene pessoal','Auxílio no banho, vestuário e cuidados pessoais, preservando a dignidade e a privacidade.'],['Alimentação','Auxílio nas refeições e hidratação conforme orientações da família e da equipe de saúde.'],['Mobilidade','Apoio na locomoção e nas atividades cotidianas, respeitando os limites individuais.'],['Companhia e bem-estar','Conversas, atividades recreativas e presença acolhedora.'],['Rotina domiciliar','Acompanhamento da rotina no conforto do próprio lar.'],['Acompanhamento externo','Auxílio em passeios, consultas e compromissos, conforme combinado.'],['Apoio à família','Comunicação sobre a rotina do idoso e suporte durante o atendimento.']]);
+cards('etapas',[['01 — Conversa inicial','Conhecemos as necessidades do idoso e da família.'],['02 — Planejamento','Alinhamos horários, rotina e acompanhamento.'],['03 — Proposta','Apresentamos as condições de atendimento.'],['04 — Início do cuidado','Iniciamos conforme a disponibilidade e o combinado.']]);
+[['O atendimento é realizado em domicílio?','Sim, no ambiente familiar do idoso.'],['Atende idosos acamados?','Sim, conforme as necessidades individuais e os limites da atuação profissional.'],['Qual é o valor do atendimento?','O orçamento depende dos horários, rotina e necessidades.'],['É possível contratar por períodos específicos?','Conforme a disponibilidade da profissional.'],['O serviço substitui o acompanhamento médico?','Não. O serviço de cuidadora não substitui médicos ou serviços de enfermagem.'],['Como posso contratar?','Entre em contato para solicitar uma proposta.']].forEach(([q,a])=>{const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');s.textContent=q;p.textContent=a;d.append(s,p);document.getElementById('faq').append(d)});
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const msg=`Olá! Meu nome é ${f.get('nome')}. Gostaria de informações sobre atendimento.\nTipo: ${f.get('tipo')}\nPeríodo: ${f.get('periodo')}\nRegião: ${f.get('local')||'A combinar'}\nIdade do idoso: ${f.get('idade')||'Não informada'}\nMobilidade: ${f.get('mobilidade')}\nDias: ${f.getAll('dias').join(', ')||'A combinar'}\nHorário: ${f.get('horario')||'A combinar'}\nObservações: ${f.get('obs')||'Nenhuma'}`;if(WHATSAPP){location.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg)}else{const r=document.getElementById('resultado');r.hidden=false;r.textContent=msg+'\n\nWhatsApp comercial ainda não configurado.'}});
+
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const ver=new IntersectionObserver(itens=>itens.forEach(i=>{if(i.isIntersecting){i.target.classList.add('visivel');ver.unobserve(i.target)}}),{rootMargin:'0px 0px -40px'});
+  document.querySelectorAll('section:not(.hero) h2, .tile, .publico li, details, .retrato, .cartao').forEach(el=>{el.classList.add('surgir');ver.observe(el)});
+}
+
+const janela=document.getElementById('atendimento');
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#atendimento"]');if(a){e.preventDefault();document.getElementById('resultado').hidden=true;janela.showModal();janela.scrollTop=0}});
+janela.querySelector('.fechar').addEventListener('click',()=>janela.close());
+
+const detalhes=document.getElementById('detalhes');
+document.addEventListener('click',e=>{if(e.target.closest('a[href="#detalhes"]')){e.preventDefault();detalhes.showModal();detalhes.scrollTop=0}});
+detalhes.querySelector('.fechar').addEventListener('click',()=>detalhes.close());
+detalhes.querySelector('.pedir').addEventListener('click',()=>{detalhes.close();document.getElementById('resultado').hidden=true;janela.showModal();janela.scrollTop=0});
+</script></body></html>
