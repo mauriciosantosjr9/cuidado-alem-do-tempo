@@ -1,4 +1,0 @@
-Cuidado Além do Tempo
-Abra index.html em um navegador. O site funciona sem dependências externas.
-Para adicionar WhatsApp, Instagram, Facebook e e-mail, abra o index.html no Bloco de Notas, procure por CONTATOS e preencha entre as aspas. Salve e atualize a página.
-Antes de publicar: confirme serviços, região, horários, qualificações, marca e domínio; inclua fotos reais e política de privacidade adequada. O formulário apenas prepara uma mensagem enquanto o número não estiver configurado.
