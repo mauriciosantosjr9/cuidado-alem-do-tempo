@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Cuidado domiciliar humanizado para idosos. Experiência, responsabilidade, companhia e respeito."><title>Cuidado Além do Tempo — Cuidadora de Idosos</title><style>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Cuidado domiciliar humanizado para idosos. Experiência, responsabilidade, companhia e respeito."><title>Cuidado Além do Tempo — Cuidadora de Idosos</title><style>
 :root{--verde:#243B37;--verde2:#57736B;--ouro:#B69A65;--ouro-escuro:#725A2C;--creme:#FAF7F0;--areia:#EADFC8;--texto:#2C403C}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font:18px/1.7 "Segoe UI",system-ui,Arial,sans-serif;color:var(--texto);background:var(--creme)}
@@ -74,6 +74,14 @@ fieldset{border:0;padding:0;margin:0 0 18px;display:flex;flex-wrap:wrap;gap:8px}
 .aviso{font-size:15px}body:has(dialog[open]){overflow:hidden}
 @media(prefers-reduced-motion:reduce){dialog[open]{animation:none}}
 #detalhes details{border:1px solid #e4dccb;padding:14px 18px}#detalhes ul{padding-left:20px;margin:10px 0 0}
+
+#fala{position:fixed;z-index:10001;width:264px;background:#fffdf9;color:var(--texto);border-radius:20px;padding:18px 18px 16px;box-shadow:0 18px 50px #0006;font-size:17px;line-height:1.45}
+#fala[hidden]{display:none}
+#fala p{margin:0 28px 12px 0}
+#fala .btn{display:block;text-align:center;padding:11px 16px;font-size:16px;margin-top:8px}
+#fala .x{position:absolute;top:6px;right:6px;width:40px;height:40px;padding:0;font-size:22px;line-height:1;background:transparent;color:var(--verde);border-color:transparent}
+#assistente{position:fixed;left:14px;bottom:14px;z-index:10002;padding:8px 16px;font-size:14px;background:#fffdf9;color:var(--verde);border-color:#243b3733;box-shadow:0 4px 16px #0003}
+@media(prefers-reduced-motion:reduce){#assistente{display:none}}
 </style></head><body>
 <header><div class="brand">∞ Cuidado Além do Tempo<br><small style="font:11px Arial;letter-spacing:2px">CUIDADO DOMICILIAR AO IDOSO</small></div><nav><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav></header>
 <section class="hero"><div><svg width="135" height="85" viewBox="0 0 130 85" aria-hidden="true"><path d="M65 42C38 5 10 13 10 42S38 79 65 42 120 5 120 42 92 79 65 42" fill="none" stroke="#57736B" stroke-width="3.5"/><path d="M65 28C50 9 37 30 65 51 93 30 80 9 65 28" fill="#B69A65"/></svg><div class="eyebrow">EXPERIÊNCIA · RESPEITO · HUMANIDADE</div><h1>O tempo passa.<br>O cuidado permanece.</h1><p>Assistência domiciliar humanizada para idosos, proporcionando conforto, companhia e atenção especial a quem você mais ama.</p><div class="acoes"><a class="btn" href="#atendimento">Solicitar atendimento →</a><a class="btn linha" href="#detalhes">Ver serviços</a></div><div class="lema">Porque o afeto não envelhece.</div></div></section>
@@ -93,6 +101,8 @@ fieldset{border:0;padding:0;margin:0 0 18px;display:flex;flex-wrap:wrap;gap:8px}
 <label for="obs">Observações</label><textarea id="obs" name="obs" rows="3" maxlength="500"></textarea>
 <p class="aviso">Só o nome é obrigatório. Não inclua documentos nem detalhes médicos.</p><button>Preparar mensagem de atendimento →</button></form><p id="resultado" hidden aria-live="polite"></p></dialog>
 <dialog id="detalhes" aria-labelledby="detalhes-titulo"><button type="button" class="fechar" aria-label="Fechar">×</button><h2 id="detalhes-titulo">Nossos serviços</h2><p>Toque em um serviço para ver os detalhes.</p><details name="servico"><summary>Cuidados com acamados</summary><ul><li>Conforto no leito e organização do ambiente</li><li>Auxílio nas mudanças de posição, conforme orientação da equipe de saúde</li><li>Atenção às necessidades ao longo do período combinado</li></ul></details><details name="servico"><summary>Higiene pessoal</summary><ul><li>Auxílio no banho e na higiene diária</li><li>Apoio para vestir-se e arrumar-se</li><li>Respeito à privacidade e às preferências</li></ul></details><details name="servico"><summary>Alimentação</summary><ul><li>Auxílio durante as refeições</li><li>Incentivo à hidratação</li><li>Respeito às orientações da família e da equipe de saúde</li></ul></details><details name="servico"><summary>Mobilidade</summary><ul><li>Apoio para caminhar pela casa</li><li>Auxílio para sentar e levantar</li><li>Respeito aos limites de cada pessoa</li></ul></details><details name="servico"><summary>Companhia e bem-estar</summary><ul><li>Conversa e presença acolhedora</li><li>Atividades recreativas, como leitura e jogos</li><li>Respeito aos gostos e ao ritmo do idoso</li></ul></details><details name="servico"><summary>Rotina domiciliar</summary><ul><li>Acompanhamento dos horários e hábitos</li><li>Apoio nas atividades do dia a dia do idoso</li><li>Rotina alinhada previamente com a família</li></ul></details><details name="servico"><summary>Acompanhamento externo</summary><ul><li>Passeios</li><li>Consultas e compromissos</li><li>Dias, horários e deslocamento combinados com antecedência</li></ul></details><details name="servico"><summary>Apoio à família</summary><ul><li>Informações sobre como foi o período</li><li>Alinhamento de mudanças na rotina</li><li>Comunicação clara durante o atendimento</li></ul></details><p class="aviso">As atividades são combinadas conforme a necessidade, a disponibilidade e os limites da atuação profissional. O serviço de cuidadora não substitui médicos ou serviços de enfermagem.</p><button type="button" class="pedir">Solicitar atendimento →</button></dialog>
+<div id="fala" role="dialog" aria-label="Ajuda" hidden><button type="button" class="x" aria-label="Fechar">×</button><p>Olá! Posso ajudar você a pedir um atendimento?</p><a class="btn" href="#atendimento">Solicitar atendimento →</a><a class="btn linha" href="#detalhes">Ver serviços</a></div>
+<button type="button" id="assistente" aria-pressed="true">Esconder cuidadora</button>
 <script>
 // ===== DADOS DE CONTATO: preencha entre as aspas. O que ficar vazio não aparece no site. =====
 const CONTATOS={
@@ -130,4 +140,48 @@ const detalhes=document.getElementById('detalhes');
 document.addEventListener('click',e=>{if(e.target.closest('a[href="#detalhes"]')){e.preventDefault();detalhes.showModal();detalhes.scrollTop=0}});
 detalhes.querySelector('.fechar').addEventListener('click',()=>detalhes.close());
 detalhes.querySelector('.pedir').addEventListener('click',()=>{detalhes.close();document.getElementById('resultado').hidden=true;janela.showModal();janela.scrollTop=0});
+
+// ===== Personagem interativa (cuidadora): anda, senta, pula e pode ser arrastada. Clique nela para pedir ajuda. =====
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const fala=document.getElementById('fala'), botao=document.getElementById('assistente');
+  let m=null, carregando=false, raf=0, timer=0;
+  const quadro=(i,d)=>'personagem/'+(d?'d/':'')+'f'+String(i+1).padStart(4,'0')+'.webp';
+  function plataformas(){
+    return [...document.querySelectorAll('.btn:not(#flutuante), .tile')].filter(e=>!e.closest('dialog,#fala')).map(e=>{const r=e.getBoundingClientRect();return{l:r.left,t:r.top,r:r.right,b:r.bottom}});
+  }
+  function fecharFala(){fala.hidden=true;cancelAnimationFrame(raf);clearTimeout(timer)}
+  function seguir(){
+    if(!m||fala.hidden) return;
+    const w=fala.offsetWidth,h=fala.offsetHeight;
+    fala.style.left=Math.max(8,Math.min(document.documentElement.clientWidth-w-8,m.x+m.size/2-w/2))+'px';
+    const acima=m.y-h-10; fala.style.top=(acima>8?acima:Math.min(innerHeight-h-8,m.y+m.size+10))+'px';
+    raf=requestAnimationFrame(seguir);
+  }
+  function abrirFala(){fala.hidden=false;seguir();clearTimeout(timer);timer=setTimeout(fecharFala,9000)}
+  function criar(){
+    m=new Shimeji({frames:i=>quadro(i),framesRight:i=>quadro(i,1),size:innerWidth<700?110:150,glow:'rgba(40,160,90,.3)',platforms:plataformas,kb:false});
+    let ini=null;
+    m.el.addEventListener('pointerdown',e=>{ini={x:e.clientX,y:e.clientY,t:performance.now()}});
+    m.el.addEventListener('pointerup',e=>{if(ini&&Math.hypot(e.clientX-ini.x,e.clientY-ini.y)<10&&performance.now()-ini.t<450){fala.hidden?abrirFala():fecharFala()}ini=null});
+  }
+  function ligar(){
+    if(m||carregando) return;
+    if(window.Shimeji){criar();return}
+    carregando=true;
+    const s=document.createElement('script');s.src='personagem/motor.js';
+    s.onload=()=>{carregando=false;if(botao.getAttribute('aria-pressed')==='true')criar()};
+    s.onerror=()=>{carregando=false;botao.hidden=true};
+    document.head.append(s);
+  }
+  function desligar(){fecharFala();if(m){m.destroy();m.cv.remove();m=null}}
+  botao.addEventListener('click',()=>{
+    const on=botao.getAttribute('aria-pressed')!=='true';
+    botao.setAttribute('aria-pressed',on);botao.textContent=on?'Esconder cuidadora':'Mostrar cuidadora';
+    on?ligar():desligar();
+  });
+  fala.querySelector('.x').addEventListener('click',fecharFala);
+  fala.addEventListener('click',e=>{if(e.target.closest('a'))fecharFala()});
+  addEventListener('load',()=>setTimeout(ligar,600));
+})();
 </script></body></html>
