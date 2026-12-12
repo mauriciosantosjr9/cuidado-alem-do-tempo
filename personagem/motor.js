@@ -48,6 +48,9 @@
       Object.assign(el.style, { position: 'fixed', left: 0, top: 0, width: this.size + 'px', height: this.size + 'px', zIndex: this.o.zIndex,
         cursor: 'grab', touchAction: 'none', userSelect: 'none', backgroundSize: 'contain', backgroundRepeat: 'no-repeat', willChange: 'transform' });
       el.setAttribute('aria-hidden', 'true');
+      // o quadro e desenhado num canvas: a imagem anterior so sai quando a nova ja carregou (sem piscar)
+      this.tela = document.createElement('canvas'); this.tela.width = this.tela.height = 320;
+      Object.assign(this.tela.style, { display: 'block', width: '100%', height: '100%', pointerEvents: 'none' }); el.appendChild(this.tela);
       this.shadow = document.createElement('div');
       Object.assign(this.shadow.style, { position: 'fixed', left: 0, top: 0, width: this.size * 0.55 + 'px', height: this.size * 0.07 + 'px', borderRadius: '50%',
         background: 'radial-gradient(closest-side, rgba(0,0,0,.45), rgba(0,0,0,0))', pointerEvents: 'none', zIndex: this.o.zIndex - 1, opacity: 0, transition: 'opacity .2s' });
@@ -164,7 +167,7 @@
           if (timeout) {
             const tall = this.icons.filter(q => q.b - q.t >= this.size * 0.42);
             this.hideTarget = null; this.perch = false;
-            if (this.o.interact && this.icons.length) {
+            if (this.o.interact && !this.o.semSumir && this.icons.length) {
               const r = Math.random();
               if (tall.length && r < 0.25) { this.hideTarget = pick(tall); return 'Vanish' + S_(side); }          // esconde atrás do ícone
               if (r < 0.5) { this.hideTarget = pick(this.icons); this.perch = true; return 'Vanish' + S_(side); } // aparece em cima do ícone
@@ -337,8 +340,9 @@
       if (this.d.base === 'Appear' && !this._a1 && this.si >= Math.floor(this.seq.length * 0.35)) { this._a1 = true; this._fxBurst(this.x + this.size / 2, this.y + this.size * 0.55, 'out'); }
       const sp = this.seq[this.si], tf = sp.tf;
       const lado = !this.facingLeft && !!SIDE_VIEW[this.d.base];       // pose de lado indo para a direita
-      const src = (lado && this.urlsR[sp.i]) || this.urls[sp.i];
-      if (this._src !== src) { this.el.style.backgroundImage = `url("${src}")`; this._src = src; this._i = sp.i; }
+      const usaLado = lado && this.urlsR[sp.i]; this._load(sp.i);
+      const src = usaLado ? this.urlsR[sp.i] : this.urls[sp.i], im = (usaLado ? this.imgsR : this.imgs)[sp.i];
+      if (this._src !== src && im && im.complete && im.naturalWidth) { const g = this.tela.getContext('2d'); g.clearRect(0, 0, 320, 320); g.drawImage(im, 0, 0, 320, 320); this._src = src; this._i = sp.i; }
       const flip = !this.facingLeft;
       if (this._flip !== undefined && this._flip !== flip && !OFF_FLOOR.has(this.d.base)) this.turn = 5;
       this._flip = flip;

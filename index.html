@@ -160,7 +160,8 @@ detalhes.querySelector('.pedir').addEventListener('click',()=>{detalhes.close();
   }
   function abrirFala(){fala.hidden=false;seguir();clearTimeout(timer);timer=setTimeout(fecharFala,9000)}
   function criar(){
-    m=new Shimeji({frames:i=>quadro(i),framesRight:i=>quadro(i,1),size:innerWidth<700?110:150,glow:'rgba(40,160,90,.3)',platforms:plataformas,kb:false});
+    m=new Shimeji({frames:i=>quadro(i),framesRight:i=>quadro(i,1),size:innerWidth<700?110:150,glow:'rgba(40,160,90,.3)',platforms:plataformas,kb:false,semSumir:true});
+    const v=Shimeji.EMOTES.indexOf('Vanish');if(v>=0)Shimeji.EMOTES.splice(v,1); // sem o gesto de desaparecer
     let ini=null;
     m.el.addEventListener('pointerdown',e=>{ini={x:e.clientX,y:e.clientY,t:performance.now()}});
     m.el.addEventListener('pointerup',e=>{if(ini&&Math.hypot(e.clientX-ini.x,e.clientY-ini.y)<10&&performance.now()-ini.t<450){fala.hidden?abrirFala():fecharFala()}ini=null});
