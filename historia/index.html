@@ -1,0 +1,36 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Cuidado Além do Tempo — Nossa história</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#0b1230}
+body{height:900vh;font:18px/1.5 "Segoe UI",system-ui,Arial,sans-serif;color:#faf7f0}
+#mundo{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;display:block;background:linear-gradient(#0b1230,#1d2a55)}
+#marca{position:fixed;left:0;right:0;top:max(9vh,68px);text-align:center;font:clamp(28px,6vw,54px)/1.15 Georgia,serif;text-shadow:0 2px 20px #0008;pointer-events:none;padding:0 16px}
+#dica{position:fixed;left:50%;bottom:5vh;width:30px;height:48px;margin-left:-15px;border:2px solid #faf7f0;border-radius:20px;pointer-events:none}
+#dica::after{content:"";position:absolute;left:11px;top:8px;width:4px;height:9px;border-radius:4px;background:#faf7f0;animation:rola 1.5s ease-in-out infinite}
+@keyframes rola{0%{opacity:0;transform:none}30%{opacity:1}80%{opacity:0;transform:translateY(17px)}}
+#barra{position:fixed;right:6px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:2px}
+#barra button{width:28px;height:30px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+#barra button::after{content:"";width:8px;height:8px;border-radius:8px;background:#ffffff80;box-shadow:0 0 6px #0008;transition:height .35s,background .35s}
+#barra button.on::after{height:24px;background:#e9c983}
+#vinheta{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 58%,#05080a66 100%)}
+#fim{position:fixed;left:0;right:0;bottom:5vh;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;opacity:0;visibility:hidden;padding:0 16px}
+#fim h1{margin:0;font:normal clamp(30px,6vw,56px)/1.15 Georgia,serif;text-shadow:0 2px 20px #0008}
+#fim a.acao{display:inline-flex;align-items:center;gap:10px;background:#eadfc8;color:#243b37;text-decoration:none;font-weight:bold;font-size:19px;padding:16px 30px;border-radius:40px;box-shadow:0 10px 40px #0006}
+#fim a.acao:hover{filter:brightness(1.07)}
+#pular{position:fixed;left:14px;top:14px;color:#faf7f0;background:#14241f8c;border:1px solid #ffffff33;border-radius:30px;padding:8px 16px;font-size:14px;text-decoration:none;backdrop-filter:blur(8px)}
+a:focus-visible,button:focus-visible{outline:3px solid #e9c983;outline-offset:3px}
+.sem3d{height:auto}.sem3d #mundo,.sem3d #vinheta,.sem3d #barra,.sem3d #dica{display:none}.sem3d #fim{position:static;opacity:1;visibility:visible;padding-top:30vh}.sem3d #marca{display:none}
+@media(prefers-reduced-motion:reduce){#dica::after{animation:none}}
+</style></head><body>
+<canvas id="mundo" role="img" aria-label="Animação: o tempo passa, um senhor está sozinho em casa, a cuidadora chega, cuida dele, o jardim floresce, a família se reúne e forma-se o símbolo do infinito com um coração."></canvas>
+<div id="vinheta" aria-hidden="true"></div>
+<div id="marca">Cuidado Além do Tempo</div>
+<div id="dica" aria-hidden="true"></div>
+<nav id="barra" aria-label="Capítulos"><button type="button" aria-label="O tempo" title="O tempo"></button><button type="button" aria-label="Em casa" title="Em casa"></button><button type="button" aria-label="A chegada" title="A chegada"></button><button type="button" aria-label="O cuidado" title="O cuidado"></button><button type="button" aria-label="A família" title="A família"></button><button type="button" aria-label="Juntos" title="Juntos"></button></nav>
+<a id="pular" href="../index.html">← Voltar ao site</a>
+<div id="fim"><h1>Cuidado Além do Tempo</h1><a class="acao" href="../index.html#atendimento">♥ Solicitar atendimento →</a></div>
+<script src="../personagem/motor.js"></script>
+<script src="motor3d.js"></script>
+<script src="cena.js"></script>
+</body></html>
